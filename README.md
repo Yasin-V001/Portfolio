@@ -4,7 +4,7 @@ Welcome to my portfolio website, built with **Next.js**! This project showcases 
 
 ## Live Link
 
-You can view the live version of my portfolio here: [Live Portfolio](https://adhiraj-saha-portfolio.vercel.app)
+You can view the live version of my portfolio here: [Live Portfolio](https://Yasin-Varan-portfolio.vercel.app)
 
 ## Features
 

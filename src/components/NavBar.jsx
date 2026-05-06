@@ -65,7 +65,7 @@ const NavBar = () => {
     /* {
       title: "LinkedIn",
       icon: <IconBrandLinkedin className="h-full w-full dark:text-blue-600" />,
-      href: "https://www.linkedin.com/in/adhirajsaha",
+      href: "https://www.linkedin.com/in/YasinVaran",
       target: "_blank",
     },
     {
