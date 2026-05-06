@@ -1,8 +1,8 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Adhiraj's Portfolio",
-  description: "Adhiraj Saha's Portfolio",
+  title: "Yasin's Portfolio",
+  description: "Yasin Varan's Portfolio",
 };
 
 export default function RootLayout({ children }) {

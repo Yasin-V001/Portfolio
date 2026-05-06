@@ -85,7 +85,7 @@ const projectslist = [
       "/Projects-images/project (2).PNG",
     tools: ["Dotnet","Next.js","Docker", "TailwindCSS"],
     githubLink: "https://github.com/Yasin-V001/nextjs-portfolio",
-    liveLink: "https://adhiraj-saha-portfolio.vercel.app",
+    liveLink: "https://Yasin-Varan-portfolio.vercel.app",
   },
   {
     id: 5,
@@ -133,7 +133,7 @@ const projectslist = [
       "/Projects-images/project (8).png",
     tools: ["Dotnet", "PostgreSQL", "Azuredevops"],
     githubLink: "https://github.com/Yasin-V001/Resume-Analyzer",
-    liveLink: "https://adhiraj.pythonanywhere.com",
+    liveLink: "https://Yasin.pythonanywhere.com",
   },
   
   {
