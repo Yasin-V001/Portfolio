@@ -11,12 +11,12 @@ const experienceData = [
       "Testing",
       "Deployment",
     ],
-    startDate: "2026-04-01",
+    startDate: "2026.4",
     endDate: "Present",
     location: "Remote",
   },
   {
-    logo: "/experience/RickyTechs.png",
+    logo: "/experience/RickyTechs.jpg",
     company: "RickyTechs",
     jobTitle: "Senior .Net Engineer",
     skills: [
@@ -33,12 +33,12 @@ const experienceData = [
       "RBAC",
       "CI/CD",
     ],
-    startDate: "2025-10-01",
-    endDate: "2026-03-31",
+    startDate: "2025.10",
+    endDate: "2026.03",
     location: "Remote",
   },
   {
-    logo: "/experience/CrowdStreet.png",
+    logo: "/experience/CrowdStreet.jpg",
 
     company: "CrowdStreet",
     jobTitle: "Senior .Net Developer",
@@ -55,12 +55,12 @@ const experienceData = [
       "Security",
       "Load Testing",
     ],
-    startDate: "2023-04-01",
-    endDate: "2025-09-30",
+    startDate: "2023.4",
+    endDate: "2025.9",
     location: "Remote",
   },
   {
-    logo: "/experience/ePayPolicy.png",
+    logo: "/experience/ePayPolicy.jpg",
     company: "ePayPolicy",
     jobTitle: "C# Developer",
     skills: [
@@ -74,8 +74,8 @@ const experienceData = [
       "Testing",
       "Debugging",
     ],
-    startDate: "2020-01-01",
-    endDate: "2023-03-31",
+    startDate: "2020.1",
+    endDate: "2023.3",
     location: "Remote",
   },
 ];

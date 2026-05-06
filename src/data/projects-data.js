@@ -82,7 +82,7 @@ const projectslist = [
     name: "SaaS Project Management System",
     description: "Create a SaaS app where companies can manage projects, tasks, teams, comments, deadlines, files, and notifications. Each company has its own workspace and users.",
     image:
-      "/Projects-images/project (2).PNG",
+      "/Projects-images/project (2).png",
     tools: ["Dotnet","Next.js","Docker", "TailwindCSS"],
     githubLink: "https://github.com/Yasin-V001/nextjs-portfolio",
     liveLink: "https://Yasin-Varan-portfolio.vercel.app",
